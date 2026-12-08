@@ -81,6 +81,7 @@ issues, and comments. You can also reach us through [discord](https://m3org.com/
     - [Babylonjs Blender Exporter](https://github.com/BabylonJS/BlenderExporter)
     - [Sketchfab plugin](https://github.com/sketchfab/blender-plugin/releases/tag/1.5.0)
     - [Polyhaven](https://github.com/Poly-Haven/polyhavenassets)
+    - [Mint Asset Browser](https://github.com/mintdotgg/mint-blender-addon) - Open-source GPL-3.0 Blender add-on for ~5,470 free CC0 3D GLB models
 - [Spoke](https://github.com/mozilla/spoke) - Easily create custom 3D environments
 - [Open Brush](https://openbrush.app/) - Derivative made from the open source code of Tilt Brush
 - [Three.js editor](https://threejs.org/editor/) - Web editor for [three.js](https://threejs.org/)
